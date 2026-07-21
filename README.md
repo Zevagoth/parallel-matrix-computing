@@ -54,11 +54,3 @@ g++ -O3 -fopenmp ParallelMatrixProject.cpp -o parallel_matrix
 ./parallel_matrix
 ```
 
----
-
-## 👤 Author
-
-**Hisham Jawarneh**  
-- Bachelor of Science in Data Science & Artificial Intelligence, Hashemite University  
-- GitHub: [@Zevagoth](https://github.com/Zevagoth)  
-- LinkedIn: [Hisham Jawarneh](https://www.linkedin.com/in/hisham-jawarneh-983670364/)
